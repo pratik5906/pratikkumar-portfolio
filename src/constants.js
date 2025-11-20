@@ -95,6 +95,41 @@ export const education = [
 ];
 
 
+// --------------------------- Experience Section ---------------------------
+
+export const experience = [
+  {
+    id: 0,
+    role: "Cybersecurity Virtual Job Simulation",
+    company: "Deloitte (Forage)",
+    date: "Sep 2025 – Nov 2025",
+    certificate:
+      "https://drive.google.com/file/d/14I0VKlOHBZdd-_KsiIUq9GYb5B2rEQwB/view?usp=share_link",
+    desc: [
+      "Completed practical tasks covering essential cybersecurity concepts.",
+      "Analyzed threat scenarios and prepared security recommendations.",
+      "Hands-on exposure to real Deloitte-style cybersecurity workflows.",
+    ],
+    skills: ["Cybersecurity", "Threat Analysis", "Risk Assessment"],
+  },
+
+  {
+    id: 1,
+    role: "Data Analytics Virtual Job Simulation",
+    company: "Deloitte (Forage)",
+    date: "Nov 2025",
+    certificate:
+      "https://drive.google.com/file/d/18M8eCwZcSXfcQdsKVTkjuskKwkuoPRKE/view?usp=share_link",
+    desc: [
+      "Completed tasks involving data analysis and forensic technology.",
+      "Delivered insights from structured/unstructured datasets.",
+      "Worked with real Deloitte-style analytical case studies.",
+    ],
+    skills: ["Data Analysis", "Forensic Technology", "Problem Solving"],
+  },
+];
+
+
 // --------------------------- Projects Section ---------------------------
 
 export const projects = [
@@ -120,7 +155,8 @@ Python, SpeechRecognition, pyttsx3, Wikipedia API
     images: [v0],
     tags: ["Python", "SpeechRecognition", "pyttsx3", "NLP"],
     github: "https://github.com/pratik5906/Virtual-Voice-Assistant-using-python",
-    webapp: "https://github.com/pratik5906/Virtual-Voice-Assistant-using-python",
+    webapp:
+      "https://github.com/pratik5906/Virtual-Voice-Assistant-using-python",
   },
 
   {
@@ -140,8 +176,10 @@ Android Studio, Java, MediaPlayer API
 `,
     images: [tour1, tour2, tour3],
     tags: ["Android", "Java", "Material UI"],
-    github: "https://github.com/pratik5906/Music-Player-Using-Java-and-android-studio",
-    webapp: "https://github.com/pratik5906/Music-Player-Using-Java-and-android-studio",
+    github:
+      "https://github.com/pratik5906/Music-Player-Using-Java-and-android-studio",
+    webapp:
+      "https://github.com/pratik5906/Music-Player-Using-Java-and-android-studio",
   },
 
   {
